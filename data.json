@@ -1694,7 +1694,7 @@
       "otherPrice": "",
       "surcharge": "",
       "paymentDate": "",
-      "paymentStatus": "Pending"
+      "paymentStatus": "Overdue"
     },
     {
       "id": "acc2bb28-091f-49e3-b049-730ab8be18bf",
