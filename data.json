@@ -2443,14 +2443,6 @@
       "description": "Bed sheets and pillows ",
       "amount": "54.62",
       "date": ""
-    },
-    {
-      "id": "24d5b8af-2bde-4724-9207-480fc4e22ea3",
-      "truckId": "39d770d8-c097-40f7-8aa2-1bb1cc19d0e3",
-      "category": "Fuel",
-      "description": "",
-      "amount": "",
-      "date": ""
     }
   ]
 }
