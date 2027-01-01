@@ -1968,7 +1968,7 @@
           "time": "15:00"
         }
       ],
-      "basePricePerWeek": "",
+      "basePricePerWeek": "3",
       "otherPrice": "",
       "surcharge": "",
       "paymentDate": "",
