@@ -1987,6 +1987,7 @@
           "id": "4989f23f-ecb0-4ffb-a231-77ef8337498c",
           "qty": "1",
           "price": "1823",
+          "note": "",
           "day": "Sunday",
           "time": "15:00"
         },
@@ -1994,6 +1995,7 @@
           "id": "3a0c1282-b997-4041-b689-1fb2ede206de",
           "qty": "1",
           "price": "1823",
+          "note": "",
           "day": "Tuesday",
           "time": "15:00"
         },
@@ -2001,6 +2003,7 @@
           "id": "997c6995-b106-4d03-a94d-4beafefeb3b0",
           "qty": "1",
           "price": "1823",
+          "note": "",
           "day": "Friday",
           "time": "15:00"
         }
