@@ -1957,6 +1957,7 @@
           "id": "7d63d99a-8691-4b31-90e5-16a420cb37bd",
           "qty": "1",
           "price": "1849",
+          "note": "",
           "day": "Tuesday",
           "time": "15:00"
         },
@@ -1964,11 +1965,47 @@
           "id": "4115b6fc-f8aa-41dc-aec8-3282b4b0a654",
           "qty": "1",
           "price": "1849",
+          "note": "",
           "day": "Thursday",
           "time": "15:00"
         }
       ],
       "basePricePerWeek": "3698",
+      "otherPrice": "",
+      "surcharge": "",
+      "paymentDate": "",
+      "paymentStatus": "Pending"
+    },
+    {
+      "id": "151f83dd-fb71-431a-b035-0993ff47db1e",
+      "truckId": "39d770d8-c097-40f7-8aa2-1bb1cc19d0e3",
+      "contactId": "",
+      "periodStart": "",
+      "periodEnd": "",
+      "blocks": [
+        {
+          "id": "4989f23f-ecb0-4ffb-a231-77ef8337498c",
+          "qty": "1",
+          "price": "",
+          "day": "",
+          "time": ""
+        },
+        {
+          "id": "3a0c1282-b997-4041-b689-1fb2ede206de",
+          "qty": "1",
+          "price": "",
+          "day": "",
+          "time": ""
+        },
+        {
+          "id": "997c6995-b106-4d03-a94d-4beafefeb3b0",
+          "qty": "1",
+          "price": "",
+          "day": "",
+          "time": ""
+        }
+      ],
+      "basePricePerWeek": "",
       "otherPrice": "",
       "surcharge": "",
       "paymentDate": "",
